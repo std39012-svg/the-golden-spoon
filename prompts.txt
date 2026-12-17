@@ -1,0 +1,26 @@
+THE GOLDEN SPOON — AI CONTENT GENERATION PROMPTS
+================================================
+
+Prompt 1: Business / Brand Identity
+-----------------------------------
+Act as a brand strategist. Create a warm, modern, elegant identity for a sample restaurant named "The Golden Spoon". The brand should communicate thoughtful food, friendly hospitality, quality, and memorable shared moments. Use a refined cream, charcoal, and muted gold colour palette. Keep the voice welcoming, clear, and suitable for a broad audience.
+
+Prompt 2: Website Section Headings and Body Content
+---------------------------------------------------
+Act as a professional restaurant website copywriter. Write concise, inviting website copy for The Golden Spoon. Include a home hero heading, a short welcome paragraph, an About section, menu introduction, specials section, contact invitation, and footer tagline. Use simple English, short paragraphs, and a modern, elegant tone. Do not make unsupported claims about awards, history, or real-world operations.
+
+Prompt 3: Menu Item Descriptions
+-------------------------------
+Create a sample restaurant menu for The Golden Spoon with starters, main courses, desserts, and drinks. Give each item a short appetizing description and a sample price in Pakistani Rupees (PKR). Keep prices realistic-looking for a classroom demonstration, but clearly label the menu as a sample rather than a verified live restaurant menu. Include vegetarian choices.
+
+Prompt 4: Contact Information
+-----------------------------
+Generate clearly marked sample contact details for a fictional restaurant website: a Karachi, Pakistan street address, daily opening hours, and a placeholder email address. Make it clear that the details are illustrative and must be replaced with verified business information before a real launch. Do not invent a real phone number.
+
+Prompt 5: HTML, CSS, and JavaScript Requirements
+-------------------------------------------------
+Act as a senior front-end developer and create a beginner-friendly, responsive restaurant menu and information portal. Use semantic HTML5, an external stylesheet, a small internal style block, one inline style demonstration, and JavaScript DOM manipulation. Include a category filter, mobile navigation, accessible labels, and client-side contact form validation. Organize the project into index.html, styles.css, script.js, prompts.txt, README.md, and an assets folder. Explain that a demo contact form does not send messages unless connected to a backend.
+
+AI CONTENT AND PROJECT NOTE
+---------------------------
+The copy, menu names, sample prices, and contact details in this project are demonstration content for an educational assignment. Review and replace all illustrative details before using the website for an actual restaurant.
